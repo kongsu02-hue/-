@@ -121,6 +121,11 @@ h2{font-family:var(--f-title);font-weight:600;font-size:1.45rem;margin:0;color:v
 .film p{margin:0 0 1rem;color:var(--ink-soft)}
 .film .btn-fill{background:var(--navy);color:var(--white);border-color:var(--navy)}
 .film .btn-line{color:var(--navy);border-color:var(--navy)}
+.links{margin:0 0 1rem}
+.links div{padding-block:.55rem;border-bottom:1px solid var(--rule-light)}
+.links dt{font-size:.8rem;font-weight:700;color:var(--ink-soft)}
+.links dd{margin:0;word-break:break-all;font-size:.92rem}
+.links a{color:var(--navy);text-decoration-color:var(--gold);text-underline-offset:3px}
 @media (max-width:600px){.film{grid-template-columns:1fr}.film video{max-width:340px;margin:0 auto}}
 
 /* fee */
@@ -224,9 +229,15 @@ footer b{color:var(--white);display:block}
         </video>
         <div>
           <p>송년의 밤을 30초로 소개합니다. 단체방에 함께 공유해 주세요.</p>
+          <dl class="links">
+            <div><dt>영상 링크</dt><dd><a id="vurl" href="https://kongsu02-hue.github.io/mju2026/video/promo-30s.mp4" target="_blank" rel="noopener">https://kongsu02-hue.github.io/mju2026/video/promo-30s.mp4</a></dd></div>
+            <div><dt>이 페이지 링크</dt><dd><a id="purl" href="https://kongsu02-hue.github.io/mju2026/" target="_blank" rel="noopener">https://kongsu02-hue.github.io/mju2026/</a></dd></div>
+          </dl>
           <div class="cta">
-            <a class="btn btn-fill" href="video/promo-30s.mp4" target="_blank" rel="noopener">영상 따로 열기</a>
+            <button class="btn btn-fill" type="button" data-copy="vurl">영상 링크 복사</button>
+            <button class="btn btn-line" type="button" data-copy="purl">페이지 링크 복사</button>
           </div>
+          <p class="status" id="lstatus" role="status"></p>
         </div>
       </div>
     </div>
@@ -303,6 +314,12 @@ footer b{color:var(--white);display:block}
     function fallback(){var r=document.createRange();r.selectNodeContents(acct);var s=window.getSelection();s.removeAllRanges();s.addRange(r);st.textContent='계좌번호를 선택했습니다. 길게 눌러 복사하세요.';}
     try{ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){st.textContent='계좌번호를 복사했습니다.';},fallback);} else fallback(); }catch(e){fallback();}
   });
+  var ls=document.getElementById('lstatus');
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
+    var el=document.getElementById(b.dataset.copy),t=el.textContent.trim();
+    function fb(){var r=document.createRange();r.selectNodeContents(el);var x=window.getSelection();x.removeAllRanges();x.addRange(r);ls.textContent='링크를 선택했습니다. 길게 눌러 복사하세요.';}
+    try{ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){ls.textContent='링크를 복사했습니다. 단체방에 붙여 넣으세요.';},fb);} else fb(); }catch(e){fb();}
+  });});
 })();
 </script>
 
