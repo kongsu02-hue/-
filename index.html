@@ -114,6 +114,15 @@ h2{font-family:var(--f-title);font-weight:600;font-size:1.45rem;margin:0;color:v
 .org dd{margin:0;font-size:.92rem;color:#d7dbe5}
 .org-note{font-size:.88rem;color:#c9cfdc;margin:.9rem 0 0}
 
+
+/* video */
+.film{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:1.6rem;align-items:end}
+.film video{width:100%;aspect-ratio:9/16;background:var(--navy);display:block}
+.film p{margin:0 0 1rem;color:var(--ink-soft)}
+.film .btn-fill{background:var(--navy);color:var(--white);border-color:var(--navy)}
+.film .btn-line{color:var(--navy);border-color:var(--navy)}
+@media (max-width:600px){.film{grid-template-columns:1fr}.film video{max-width:340px;margin:0 auto}}
+
 /* fee */
 .acct{border:1px solid var(--navy);padding:1.3rem 1.2rem;display:grid;gap:.4rem;background:var(--white)}
 .acct .num{font-family:var(--f-num);font-weight:600;font-size:clamp(2rem,9vw,2.6rem);line-height:1.1;color:var(--navy);font-variant-numeric:lining-nums tabular-nums;user-select:all}
@@ -163,6 +172,7 @@ footer b{color:var(--white);display:block}
       </dl>
       <div class="cta">
         <a class="btn btn-fill" href="#program">프로그램 보기</a>
+        <a class="btn btn-line" href="#film">홍보 영상 보기</a>
         <a class="btn btn-line" href="#fee">참석비 납부 안내</a>
       </div>
     </div>
@@ -205,9 +215,26 @@ footer b{color:var(--white);display:block}
     </div>
   </section>
 
+  <section id="film" style="padding-top:0">
+    <div class="in">
+      <div class="sec-head"><span class="no">III</span><h2>30초 홍보 영상</h2></div>
+      <div class="film">
+        <video controls playsinline preload="metadata" poster="video/poster.jpg" src="video/promo-30s.mp4">
+          <a href="video/promo-30s.mp4">홍보 영상 보기</a>
+        </video>
+        <div>
+          <p>송년의 밤을 30초로 소개합니다. 단체방에 함께 공유해 주세요.</p>
+          <div class="cta">
+            <a class="btn btn-fill" href="video/promo-30s.mp4" target="_blank" rel="noopener">영상 따로 열기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="activity" style="padding-top:0">
     <div class="in">
-      <div class="sec-head"><span class="no">III</span><h2>올해의 동문회</h2></div>
+      <div class="sec-head"><span class="no">IV</span><h2>올해의 동문회</h2></div>
       <div class="gallery">
         <figure class="wide">
           <img src="images/hiking_2026-08-15.jpg" alt="청계산 등산안내도 앞에서 총동문회 등산 동호회 현수막을 들고 찍은 단체사진" width="1400" height="788" loading="lazy">
@@ -223,7 +250,7 @@ footer b{color:var(--white);display:block}
 
   <div class="dark about" id="about">
     <div class="in">
-      <div class="sec-head"><span class="no">IV</span><h2>총동문회 소개</h2></div>
+      <div class="sec-head"><span class="no">V</span><h2>총동문회 소개</h2></div>
       <p class="lead">회원 상호 간의 친목과 우의를 도모하며, 회원의 사회 활동 지원과 모교 발전에 기여합니다.</p>
       <ul class="aims"><li>회원 상호 간 친목 도모</li><li>사회 활동 지원</li><li>모교 발전 기여</li></ul>
       <p class="label sub">함께하는 전공</p>
@@ -242,7 +269,7 @@ footer b{color:var(--white);display:block}
 
   <section id="fee">
     <div class="in">
-      <div class="sec-head"><span class="no">V</span><h2>참석비 · 회비 납부</h2></div>
+      <div class="sec-head"><span class="no">VI</span><h2>참석비 · 회비 납부</h2></div>
       <p class="lead">참석비(1인 3만원)와 동문회비는 아래 계좌로 보내 주세요.</p>
       <div class="acct">
         <span class="label" style="color:var(--ink-soft)">카카오뱅크</span>
