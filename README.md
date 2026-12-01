@@ -6,4 +6,4 @@
 
 `index.html` 한 파일로 된 홍보 웹페이지입니다. GitHub Pages로 게시됩니다.
 
-홈페이지 주소: https://kongsu02-hue.github.io/mju2026/
+홈페이지 주소: https://kongsu02-hue.github.io/mju2026/ (저장소 이름: mju2026)
