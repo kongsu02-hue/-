@@ -5,3 +5,5 @@
 - 참석비: 실 참석자 1인 3만원 (기념품 제공)
 
 `index.html` 한 파일로 된 홍보 웹페이지입니다. GitHub Pages로 게시됩니다.
+
+홈페이지 주소: https://kongsu02-hue.github.io/mju2026/
