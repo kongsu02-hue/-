@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache">
 <title>2026 총동문회 송년의 밤</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="2026 명지대학원 보안·안보학과 총동문회 정기 총회 및 송년의 밤 · 12월 16일(수) 17:30 양재역 인근 오선채">
@@ -202,7 +203,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   .booking .go{grid-column:1/-1}
 }
 
-.bylaws-btn{width:min(320px,100%);min-height:52px;font-size:1rem;margin-top:.2rem}
+.door-in .cta{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;width:min(320px,100%)}
+.door-in .cta .btn{width:100%;min-height:52px}
 
 /* association flag hung in the entrance */
 .flag{margin:.4rem auto .6rem;width:min(360px,90%);padding:8px;border:1px solid var(--brass);background:var(--wall-deep)}
@@ -241,7 +243,7 @@ footer span{font-size:.85rem;color:#c6ccd9}
     <div class="door">
       <div class="door-in">
         <img class="chandelier-img" src="images/chandelier.svg" alt="" width="600" height="640">
-        <figure class="flag"><img src="images/flag.jpg" alt="보안·안보학과 총동문회 깃발: 나무 엠블럼과 保安·安保學科 總同門會, 保安經營工學·防産安保學·融合保安安保學" width="900" height="684"></figure>
+        <figure class="flag"><img src="images/flag.jpg?v=2" alt="보안·안보학과 총동문회 깃발: 나무 엠블럼과 保安·安保學科 總同門會, 保安經營工學·防産安保學·融合保安安保學" width="900" height="684"></figure>
         <span class="plaque">2026 ANNUAL ASSEMBLY</span>
         <h1>정기 총회 및<br>송년의 밤</h1>
         <div class="date"><b>12 · 16</b><span>WED · 17:30</span></div>
@@ -250,8 +252,8 @@ footer span{font-size:.85rem;color:#c6ccd9}
           <a class="btn solid" href="#program">프로그램</a>
           <a class="btn" href="#film">홍보 영상</a>
           <a class="btn" href="#gallery">갤러리</a>
+          <a class="btn" href="bylaws/">회칙</a>
         </div>
-        <a class="btn solid bylaws-btn" href="bylaws/">총동문회 회칙 보기 →</a>
       </div>
     </div>
   </div>
