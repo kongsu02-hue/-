@@ -253,6 +253,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .affiliates em{display:block;font-style:normal;font-family:var(--f-sc);letter-spacing:.12em;font-size:.82rem;color:var(--brass-soft);margin:-.1rem 0 .3rem}
 .affiliates b{font-family:var(--f-num);font-size:1.6rem;letter-spacing:.12em;font-weight:600}
 @media (max-width:440px){.org.affiliates{grid-template-columns:1fr 1fr}}
+.affiliates .club b{font-family:var(--f-title);font-size:1.12rem;letter-spacing:0;font-weight:700}
+.affiliates .club em{margin:0 0 .2rem}
+.affiliates .club a{font-size:.85rem;color:#c6ccd9;text-decoration-color:var(--brass);text-underline-offset:3px}
 
 footer{padding-block:2.6rem calc(2.6rem + env(safe-area-inset-bottom,0px));text-align:center;border-top:6px double var(--brass)}
 footer img{width:44px;height:44px;border-radius:50%;margin:0 auto .8rem}
@@ -425,6 +428,8 @@ footer span{font-size:.85rem;color:#c6ccd9}
       <div class="org affiliates">
         <div><b>MSG</b><em>Myongji Security General</em><span>장군단 모임</span></div>
         <div><b>MSD</b><em>Myongji Security Doctor</em><span>박사들 모임</span></div>
+        <div class="club"><em>CLUB</em><b>골프동호회</b><a href="#gallery">활동 사진 보기</a></div>
+        <div class="club"><em>CLUB</em><b>등산동호회</b><a href="#gallery">활동 사진 보기</a></div>
       </div>
       <p class="org-note" style="margin-bottom:2.8rem">총동문회 산하 조직</p>
       <div class="c" style="margin-bottom:1rem"><span class="plaque">SECRETARIAT</span></div>
