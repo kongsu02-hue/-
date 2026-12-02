@@ -250,6 +250,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .band-card .btn{min-width:min(280px,100%)}
 .band-card .status{color:#c6ccd9;margin:0}
 
+.affiliates b{font-family:var(--f-num);font-size:1.6rem;letter-spacing:.12em;font-weight:600}
+@media (max-width:440px){.org.affiliates{grid-template-columns:1fr 1fr}}
+
 footer{padding-block:2.6rem calc(2.6rem + env(safe-area-inset-bottom,0px));text-align:center;border-top:6px double var(--brass)}
 footer img{width:44px;height:44px;border-radius:50%;margin:0 auto .8rem}
 footer b{display:block;font-family:var(--f-title);color:var(--white);font-weight:700}
@@ -417,6 +420,12 @@ footer span{font-size:.85rem;color:#c6ccd9}
         <div><b>ALMA MATER</b><span>모교 발전 기여</span></div>
       </div>
       <div class="majors"><span class="plaque">MAJORS</span><p>보안경영공학<i>·</i>방산안보<i>·</i>융합보안안보</p></div>
+      <div class="c" style="margin-bottom:1rem"><span class="plaque">AFFILIATES</span></div>
+      <div class="org affiliates">
+        <div><b>MSG</b><span>장군단 모임</span></div>
+        <div><b>MSD</b><span>박사들 모임</span></div>
+      </div>
+      <p class="org-note" style="margin-bottom:2.8rem">총동문회 산하 조직</p>
       <div class="c" style="margin-bottom:1rem"><span class="plaque">SECRETARIAT</span></div>
       <div class="org">
         <div class="top"><b>사무처</b><span>본회 제반 사무 총괄 및 대외 협력 창구</span></div>
