@@ -240,6 +240,16 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .maps .btn{width:100%;min-height:50px}
 @media (max-width:560px){.venue-photos{grid-template-columns:1fr}.venue-photos .front{max-width:320px;margin:0 auto;width:100%}}
 
+/* alumni BAND invitation */
+.band-card{max-width:520px;margin:2.6rem auto 0;padding:2rem 1.4rem 1.4rem;text-align:center;border:1px solid var(--brass);outline:1px solid rgba(179,146,86,.45);outline-offset:6px;display:grid;justify-items:center;gap:.7rem}
+.band-card h3{margin:.3rem 0 0;font-family:var(--f-title);font-weight:700;font-size:1.3rem;color:var(--white)}
+.band-card p{margin:0;color:#c6ccd9;font-size:.93rem}
+.band-card .code{font-size:.9rem;color:#c6ccd9;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;justify-content:center}
+.band-card .code b{font-family:var(--f-num);font-size:1.35rem;letter-spacing:.08em;color:var(--brass-soft);font-weight:600;user-select:all}
+.code-copy{background:transparent;border:1px solid var(--brass);color:var(--brass-soft);font:inherit;font-size:.82rem;padding:.2rem .6rem;cursor:pointer}
+.band-card .btn{min-width:min(280px,100%)}
+.band-card .status{color:#c6ccd9;margin:0}
+
 footer{padding-block:2.6rem calc(2.6rem + env(safe-area-inset-bottom,0px));text-align:center;border-top:6px double var(--brass)}
 footer img{width:44px;height:44px;border-radius:50%;margin:0 auto .8rem}
 footer b{display:block;font-family:var(--f-title);color:var(--white);font-weight:700}
@@ -263,7 +273,7 @@ footer span{font-size:.85rem;color:#c6ccd9}
 <nav class="topbar" aria-label="페이지 메뉴">
   <div class="in">
     <a class="brand" href="#top"><img src="images/logo.png" alt="" width="240" height="240"><span><b>MYONGJI ALUMNI</b>보안·안보학과 총동문회</span></a>
-    <div class="menu"><a href="#info">행사 안내</a><a href="#route">오시는 길</a><a href="#program">프로그램</a><a href="#film">홍보 영상</a><a href="#gallery">갤러리</a><a href="#about">동문회 소개</a><a href="bylaws/">회칙</a></div>
+    <div class="menu"><a href="#info">행사 안내</a><a href="#route">오시는 길</a><a href="#program">프로그램</a><a href="#film">홍보 영상</a><a href="#gallery">갤러리</a><a href="#about">동문회 소개</a><a href="https://band.us/n/a1acbab2sfR50" target="_blank" rel="noopener">밴드</a><a href="bylaws/">회칙</a></div>
     <a class="btn solid" href="#fee">참석비 납부</a>
   </div>
 </nav>
@@ -417,6 +427,14 @@ footer span{font-size:.85rem;color:#c6ccd9}
       </div>
       <p class="org-note">원우회단 · 총동문회와 원우회 간 협력</p>
       <div class="cta" style="margin-top:2.2rem"><a class="btn solid" href="bylaws/">총동문회 회칙 보기</a></div>
+      <div class="band-card">
+        <span class="plaque">ALUMNI BAND</span>
+        <h3>총동문회 밴드에서 만나요</h3>
+        <p>공지와 행사 소식, 동문 소식을 밴드에서 함께 나눕니다.</p>
+        <div class="code">초대 코드 <b id="bandcode">THD-CR9-59</b> <button type="button" class="code-copy" data-copy="bandcode" data-out="bstatus">복사</button></div>
+        <a class="btn solid" href="https://band.us/n/a1acbab2sfR50" target="_blank" rel="noopener">총동문회 밴드 가입하기</a>
+        <p class="status" id="bstatus" role="status"></p>
+      </div>
     </div>
   </section>
 
