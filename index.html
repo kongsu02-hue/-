@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Cache-Control" content="no-cache">
-<meta name="build" content="20261203054242">
+<meta name="build" content="20261203061116">
 <script>
 /* Always show the latest page at the clean address: compare with version.json (fetched past caches);
    if this copy is stale, reload once via ?v=… and then tidy the address bar back to /mju2026/. */
 (function(){
-  var BUILD="20261203054242";
+  var BUILD="20261203061116";
   try{ if(location.search.indexOf('v=')>-1) history.replaceState(null,'',location.pathname+location.hash); }catch(e){}
   try{
     fetch('version.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){
@@ -292,6 +292,13 @@ footer span{font-size:.85rem;color:#c6ccd9}
   .alcoves{grid-template-columns:1fr;max-width:340px}
   .org{grid-template-columns:1fr}
 }
+
+/* ivory lobby: flowing ribbon ceiling (drawn SVG) behind the entrance and the light sections */
+.hero{background:#ece1cb url("images/lobby-waves.svg") center/cover no-repeat;color:var(--white)}
+.hero .door{background:rgba(255,250,240,.35)}
+.hero .door-in{background:var(--wall);box-shadow:0 18px 40px -24px rgba(90,64,24,.45)}
+.booking-wrap{background:linear-gradient(transparent 0 50%,transparent 50%)}
+.marble{background:linear-gradient(rgba(246,240,229,.86),rgba(246,240,229,.86)),url("images/lobby-waves.svg") center/cover no-repeat;background-color:#f6f0e5}
 </style>
 
 <nav class="topbar" aria-label="페이지 메뉴">
