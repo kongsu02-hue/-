@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Cache-Control" content="no-cache">
-<meta name="build" content="20261203071225">
+<meta name="build" content="20261203071914">
 <script>
 /* Always show the latest page at the clean address: compare with version.json (fetched past caches);
    if this copy is stale, reload once via ?v=… and then tidy the address bar back to /mju2026/. */
 (function(){
-  var BUILD="20261203071225";
+  var BUILD="20261203071914";
   try{ if(location.search.indexOf('v=')>-1) history.replaceState(null,'',location.pathname+location.hash); }catch(e){}
   try{
     fetch('version.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){
@@ -302,6 +302,8 @@ footer span{font-size:.85rem;color:#c6ccd9}
 .thesis{max-width:720px;margin:2rem auto 0;border:1px solid var(--brass);outline:1px solid rgba(179,146,86,.45);outline-offset:5px;padding:1.4rem 1rem;text-align:center;display:grid;justify-items:center;gap:.5rem}
 .thesis b{font-family:var(--f-title);font-size:1.2rem;color:var(--white)}
 .thesis p{margin:0;color:#cbbfa8;font-size:.95rem}
+.thesis figure{margin:.8rem 0 0;width:100%}
+.thesis img{width:100%;outline:1px solid var(--brass);outline-offset:5px}
 </style>
 
 <nav class="topbar" aria-label="페이지 메뉴">
@@ -439,7 +441,7 @@ footer span{font-size:.85rem;color:#c6ccd9}
         <figure><div class="arch-frame"><img class="arch" src="images/hiking_2026-08-15.jpg" alt="청계산 등산안내도 앞에서 총동문회 등산 동호회 현수막을 들고 찍은 단체사진" width="1400" height="788" loading="lazy"></div><figcaption>등산 동호회 · 청계산 · 2026. 8. 15</figcaption></figure>
         <figure class="golf"><div class="arch-frame"><img class="arch" src="images/golf_club.jpg" alt="소나무 아래에서 명지대학교 골프 동호회 현수막을 들고 찍은 단체사진" width="563" height="1000" loading="lazy"></div><figcaption>골프 동호회</figcaption></figure>
       </div>
-      <div class="thesis"><span class="plaque">THESIS REVIEW</span><b>논문심사 지원</b><p>6월·12월 논문심사 때 후배들에게 다과를 지원했습니다</p></div>
+      <div class="thesis"><span class="plaque">THESIS REVIEW</span><b>논문심사 지원</b><p>6월·12월 논문심사 때 후배들에게 다과를 지원했습니다</p><figure><img src="images/thesis_2026-12-03.jpg" alt="논문심사 3차 심사장, 책상마다 다과와 음료가 놓여 있고 심사위원들이 발표 화면을 보고 있는 모습" width="1400" height="1050" loading="lazy"><figcaption>논문심사 3차 심사 · 2026. 12. 3</figcaption></figure></div>
     </div>
   </section>
 
