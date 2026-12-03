@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Cache-Control" content="no-cache">
-<meta name="build" content="20261203071914">
+<meta name="build" content="20261203073525">
 <script>
 /* Always show the latest page at the clean address: compare with version.json (fetched past caches);
    if this copy is stale, reload once via ?v=… and then tidy the address bar back to /mju2026/. */
 (function(){
-  var BUILD="20261203071914";
+  var BUILD="20261203073525";
   try{ if(location.search.indexOf('v=')>-1) history.replaceState(null,'',location.pathname+location.hash); }catch(e){}
   try{
     fetch('../version.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){
@@ -289,11 +289,17 @@ footer span{font-size:.85rem;color:#c6ccd9}
   .biz,.fin{grid-template-columns:1fr}
   .ledger li{grid-template-columns:1fr;gap:.1rem}
 }
+
+/* plain print finish: Korean labels, no glow, no motion, no shadows */
+.plaque{font-family:var(--f-title);font-weight:500;letter-spacing:.12em}
+.brand b{font-family:var(--f-title);letter-spacing:.08em}
+.door-in .chandelier-img{animation:none!important}
+.booking dt,.trio b,.org em,.date span,.key .bank,.biz em{font-family:var(--f-title)!important;letter-spacing:.04em!important}
 </style>
 
 <nav class="topbar" aria-label="페이지 메뉴">
   <div class="in">
-    <a class="brand" href="https://kongsu02-hue.github.io/mju2026/"><img src="../images/logo.png" alt="" width="240" height="240"><span><b>MYONGJI ALUMNI</b>보안·안보학과 총동문회</span></a>
+    <a class="brand" href="https://kongsu02-hue.github.io/mju2026/"><img src="../images/logo.png" alt="" width="240" height="240"><span><b>명지대학원</b>보안·안보학과 총동문회</span></a>
     <div class="menu"><a href="#review">2026 돌아보기</a><a href="#goals">추진 목표</a><a href="#biz">주요 사업</a><a href="#calendar">연간 일정</a><a href="#groups">산하 조직</a><a href="#finance">재정 계획</a></div>
     <a class="btn" href="https://kongsu02-hue.github.io/mju2026/">← 행사 페이지로</a>
   </div>
@@ -302,7 +308,7 @@ footer span{font-size:.85rem;color:#c6ccd9}
 <header class="wall bl-hero">
   <div class="in">
     <img class="chandelier-img" src="../images/chandelier.svg" alt="" width="600" height="640">
-    <span class="plaque">2027 BUSINESS PLAN</span>
+    <span class="plaque">명지대학원 보안·안보학과 총동문회</span>
     <h1>2027년<br>사업 계획(안)</h1>
     <p>명지대학원 보안·안보학과 총동문회가 2026년 한 해의 활동을 바탕으로 마련한 내년 사업 계획 초안입니다.</p>
     <span class="draft">(안) 표시 일정·예산은 임원회와 총회 논의를 거쳐 확정됩니다</span>
@@ -325,7 +331,7 @@ footer span{font-size:.85rem;color:#c6ccd9}
 
   <section class="marble" id="review" style="padding-top:1rem">
     <div class="in">
-      <div class="sign"><span class="en">2026 IN REVIEW</span><h2>2026년을 돌아보며</h2></div>
+      <div class="sign"><h2>2026년을 돌아보며</h2></div>
       <div class="review">
         <figure class="grad" style="margin:0">
           <img src="../images/graduation_2026.jpg" alt="학위복을 입은 졸업 동문들과 총동문회 임원들이 '졸업을 진심으로 축하합니다' 현수막 앞에서 찍은 단체사진" width="1400" height="788" loading="lazy">
@@ -347,40 +353,40 @@ footer span{font-size:.85rem;color:#c6ccd9}
 
   <section class="wall" id="goals">
     <div class="in">
-      <div class="sign"><span class="en">2027 GOALS</span><h2>2027년 추진 목표</h2></div>
+      <div class="sign"><h2>2027년 추진 목표</h2></div>
       <div class="goals">
-        <div><i>I</i><b>함께하는 동문회</b><span>동문 명부를 정비하고 새 졸업 동문의 가입을 늘려 참여 폭을 넓힙니다</span></div>
-        <div><i>II</i><b>꾸준한 모임</b><span>동호회와 산하 조직 모임을 정기 일정으로 만들어 1년 내내 이어갑니다</span></div>
-        <div><i>III</i><b>투명한 운영</b><span>회칙에 따른 예산·결산과 기부금 공개로 신뢰를 쌓습니다</span></div>
+        <div><b>함께하는 동문회</b><span>동문 명부를 정비하고 새 졸업 동문의 가입을 늘려 참여 폭을 넓힙니다</span></div>
+        <div><b>꾸준한 모임</b><span>동호회와 산하 조직 모임을 정기 일정으로 만들어 1년 내내 이어갑니다</span></div>
+        <div><b>투명한 운영</b><span>회칙에 따른 예산·결산과 기부금 공개로 신뢰를 쌓습니다</span></div>
       </div>
     </div>
   </section>
 
   <section class="marble" id="biz">
     <div class="in">
-      <div class="sign"><span class="en">SIX PROGRAMMES</span><h2>6대 주요 사업 계획(안)</h2></div>
+      <div class="sign"><h2>6대 주요 사업 계획(안)</h2></div>
       <div class="biz">
-        <article><em>FELLOWSHIP</em><h3>1. 친목 및 우의 증진</h3><ul>
+        <article><h3>1. 친목 및 우의 증진</h3><ul>
           <li>정기 총회 및 송년의 밤 개최</li>
           <li>신년 인사회 · 새해맞이 등산 <span class="tag">(안)</span></li>
           <li>등산·골프 동호회 정기 모임 지원</li></ul></article>
-        <article><em>JUNIORS</em><h3>2. 후배 지원</h3><ul>
+        <article><h3>2. 후배 지원</h3><ul>
           <li>학위수여 동문 축하 행사</li>
           <li>6월·12월 논문심사 다과 지원</li>
           <li>선후배 멘토링·진로 간담회 <span class="tag">(안)</span></li></ul></article>
-        <article><em>DIRECTORY</em><h3>3. 명부·회보 발간 및 홍보</h3><ul>
+        <article><h3>3. 명부·회보 발간 및 홍보</h3><ul>
           <li>동문 명부 정비 (연락처·근무처 갱신)</li>
           <li>연간 회보 또는 활동 소식지 발간 <span class="tag">(안)</span></li>
           <li>홈페이지·밴드로 소식 정기 공유</li></ul></article>
-        <article><em>RESEARCH</em><h3>4. 학술 연구 지원사업</h3><ul>
+        <article><h3>4. 학술 연구 지원사업</h3><ul>
           <li>MSD 중심 보안·안보 학술 세미나 <span class="tag">(안)</span></li>
           <li>동문 논문·연구 성과 소개</li>
           <li>산·학·연·관 협력 네트워크 확대</li></ul></article>
-        <article><em>CONDOLENCE</em><h3>5. 근조기 지원</h3><ul>
+        <article><h3>5. 근조기 지원</h3><ul>
           <li>회원 경조사 시 근조기 지원</li>
           <li>대상: 부모, 장인·장모, 시부모, 자녀, 배우자</li>
           <li>인사복지국 연락 체계 정비</li></ul></article>
-        <article><em>ALMA MATER</em><h3>6. 모교 및 학과 발전</h3><ul>
+        <article><h3>6. 모교 및 학과 발전</h3><ul>
           <li>학과 행사 참여와 협력</li>
           <li>발전기금 모금 <span class="tag">(안)</span></li>
           <li>원우회단과 공동 사업 협의</li></ul></article>
@@ -391,7 +397,7 @@ footer span{font-size:.85rem;color:#c6ccd9}
 
   <section class="wall" id="calendar">
     <div class="in">
-      <div class="sign"><span class="en">CALENDAR 2027</span><h2>연간 일정(안)</h2></div>
+      <div class="sign"><h2>연간 일정(안)</h2></div>
       <div class="board">
         <ol>
           <li><time>1월</time><div><strong>새해맞이 등산 · 신년 인사 <span class="tag">(안)</span></strong><span>2027 회계연도 시작 (1월 1일 ~ 12월 31일)</span></div></li>
@@ -411,19 +417,19 @@ footer span{font-size:.85rem;color:#c6ccd9}
 
   <section class="wall" id="groups" style="padding-top:0">
     <div class="in">
-      <div class="sign"><span class="en">AFFILIATES & CLUBS</span><h2>산하 조직·동호회 계획(안)</h2></div>
+      <div class="sign"><h2>산하 조직·동호회 계획(안)</h2></div>
       <div class="org">
         <div><b>MSD</b><em>Myongji Security Doctor</em><span>박사들 모임</span><ul><li>학술 세미나 주관</li><li>후배 논문·연구 조언</li></ul></div>
         <div><b>MSG</b><em>Myongji Security General</em><span>장군단 모임</span><ul><li>정기 모임</li><li>안보 분야 특강·자문</li></ul></div>
-        <div><em>CLUB</em><b>골프동호회</b><ul><li>봄·가을 정기 라운딩</li><li>신규 회원 모집</li></ul></div>
-        <div><em>CLUB</em><b>등산동호회</b><ul><li>새해맞이 등산 (1월)</li><li>여름 산행 (8월)</li></ul></div>
+        <div><em>동호회</em><b>골프동호회</b><ul><li>봄·가을 정기 라운딩</li><li>신규 회원 모집</li></ul></div>
+        <div><em>동호회</em><b>등산동호회</b><ul><li>새해맞이 등산 (1월)</li><li>여름 산행 (8월)</li></ul></div>
       </div>
     </div>
   </section>
 
   <section class="marble" id="finance">
     <div class="in">
-      <div class="sign"><span class="en">FINANCE</span><h2>재정 계획(안)</h2></div>
+      <div class="sign"><h2>재정 계획(안)</h2></div>
       <div class="fin">
         <div>
           <h3>수입 (회칙 제25조 기준)</h3>

@@ -1,6 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" class="chandelier" aria-hidden="true">
-<defs><radialGradient id="halo"><stop offset="0" stop-color="#f6e7bd" stop-opacity=".55"/><stop offset=".35" stop-color="#e9cf8e" stop-opacity=".18"/><stop offset="1" stop-color="#e9cf8e" stop-opacity="0"/></radialGradient><radialGradient id="room"><stop offset="0" stop-color="#f1dca6" stop-opacity=".16"/><stop offset="1" stop-color="#f1dca6" stop-opacity="0"/></radialGradient></defs>
-<ellipse cx="300" cy="330" rx="300" ry="260" fill="url(#room)"/>
 <g fill="none" stroke="#b39256" stroke-width="1.4">
 <path d="M266 0 Q300 26 334 0"/>
 <ellipse cx="300" cy="32" rx="3.2" ry="6"/>
@@ -114,20 +112,12 @@
 <path d="M320 520.0 l3.5 7 l-3.5 9 l-3.5 -9 z" fill="#e9e1cf" fill-opacity=".6" stroke="#d6c095" stroke-width=".5"/>
 <path d="M316.0 472 L340 508.0" stroke="#e9e1cf" stroke-width=".6" opacity=".7"/>
 <path d="M340 508.0 l3.5 7 l-3.5 9 l-3.5 -9 z" fill="#e9e1cf" fill-opacity=".6" stroke="#d6c095" stroke-width=".5"/>
-<circle cx="50" cy="371" r="34" fill="url(#halo)" class="glow"/>
 <path d="M50 362 C55 368 54 376 50 377 C46 376 45 368 50 362 Z" fill="#f6e7bd"/>
-<circle cx="550" cy="371" r="34" fill="url(#halo)" class="glow"/>
 <path d="M550 362 C555 368 554 376 550 377 C546 376 545 368 550 362 Z" fill="#f6e7bd"/>
-<circle cx="150" cy="391" r="34" fill="url(#halo)" class="glow"/>
 <path d="M150 382 C155 388 154 396 150 397 C146 396 145 388 150 382 Z" fill="#f6e7bd"/>
-<circle cx="450" cy="391" r="34" fill="url(#halo)" class="glow"/>
 <path d="M450 382 C455 388 454 396 450 397 C446 396 445 388 450 382 Z" fill="#f6e7bd"/>
-<circle cx="110" cy="241" r="34" fill="url(#halo)" class="glow"/>
 <path d="M110 232 C115 238 114 246 110 247 C106 246 105 238 110 232 Z" fill="#f6e7bd"/>
-<circle cx="490" cy="241" r="34" fill="url(#halo)" class="glow"/>
 <path d="M490 232 C495 238 494 246 490 247 C486 246 485 238 490 232 Z" fill="#f6e7bd"/>
-<circle cx="205" cy="251" r="34" fill="url(#halo)" class="glow"/>
 <path d="M205 242 C210 248 209 256 205 257 C201 256 200 248 205 242 Z" fill="#f6e7bd"/>
-<circle cx="395" cy="251" r="34" fill="url(#halo)" class="glow"/>
 <path d="M395 242 C400 248 399 256 395 257 C391 256 390 248 395 242 Z" fill="#f6e7bd"/>
 </svg>
